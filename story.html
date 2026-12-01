@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <title>For Reziel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="gate" id="gate">
+    <img src="media/r5.jpg" alt="">
+    <div class="gate-inner">
+      <h1>Reziel</h1>
+      <p>I made something for you.</p>
+      <button class="open" id="open" type="button">Open · Pindutin</button>
+      <div class="hint">Music will start when you press</div>
+    </div>
+  </div>
+
+  <button class="music-chip" id="musicChip" type="button" aria-pressed="true">Music · on</button>
+  <audio id="song" src="media/reziel_only_you.mp3" loop preload="auto"></audio>
+
+  <main class="frame" id="story">
+    <section class="chapter real" data-chapter="1">
+      <img class="bg" src="media/r1.jpg" alt="">
+      <div class="copy">
+        <div class="kicker reveal">From me to you</div>
+        <h2 class="reveal d1">I am not so good with English.</h2>
+        <p class="sub reveal d2">But this is from my heart.</p>
+      </div>
+    </section>
+
+    <section class="chapter real" data-chapter="2">
+      <img class="bg" src="media/r5.jpg" alt="">
+      <div class="copy">
+        <div class="kicker reveal">A film I made for you</div>
+        <h2 class="reveal d1">I made you a film and a song.</h2>
+        <p class="sub reveal d2">Gumawa ako ng pelikula at kanta para sa iyo.</p>
+      </div>
+    </section>
+
+    <section class="chapter real" data-chapter="3">
+      <img class="bg" src="media/r6.jpg" alt="">
+      <div class="copy">
+        <h2 class="reveal">Only you.</h2>
+        <p class="sub reveal d2">Ikaw lang, ikaw talaga.</p>
+        <p class="sub reveal d3">I still mean it.</p>
+      </div>
+    </section>
+
+    <section class="chapter real" data-chapter="4">
+      <img class="bg" src="media/r2.jpg" alt="">
+      <div class="copy">
+        <div class="kicker reveal">What is real</div>
+        <h2 class="reveal d1">I will never forget our kiss under your building.</h2>
+        <p class="sub reveal d2">We looked into each other's eyes.</p>
+        <p class="sub reveal d3">Hindi ko malilimutan ang halik natin sa ilalim ng building ninyo, habang nakatingin tayo sa mata ng isa't isa.</p>
+      </div>
+    </section>
+
+    <section class="chapter real" data-chapter="5">
+      <img class="bg" src="media/r4.jpg" alt="">
+      <div class="copy">
+        <h2 class="reveal">You care about me from your heart.</h2>
+        <p class="sub reveal d2">Nagmamalasakit ka sa akin mula sa puso mo.</p>
+      </div>
+    </section>
+
+    <section class="chapter real" data-chapter="6">
+      <img class="bg" src="media/r6.jpg" alt="">
+      <div class="copy">
+        <h2 class="reveal">Nobody else gave me that.</h2>
+      </div>
+    </section>
+
+    <section class="chapter dark almost" id="almost" data-chapter="7">
+      <div class="copy">
+        <p class="reveal">That's it.</p>
+        <p class="sub reveal d2">I just wanted you to see it from me.</p>
+        <button class="press" id="press" type="button">Press · Pindutin</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="surprise" id="surprise" aria-hidden="true">
+    <img class="bg" src="media/r6.jpg" alt="">
+    <canvas id="fw" class="fw" width="390" height="844" aria-hidden="true"></canvas>
+    <div class="surprise-inner">
+      <div class="word">Only you.</div>
+      <div class="word small">Ikaw lang, ikaw talaga.</div>
+      <div class="word">I still mean it.</div>
+      <div class="word">I love you, Reziel.</div>
+      <div class="word small">Napakahalaga mo sa'kin.</div>
+      <img class="logo" id="endLogo" src="media/logo.png" alt="Benjo Ai">
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <title>For Reziel</title>
+  <link rel="stylesheet" href="css/letter.css">
+</head>
+<body>
+  <button id="mute" type="button">Music</button>
+  <audio id="song" src="media/piano_intro.wav" loop preload="auto"></audio>
+  <nav class="dots" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </nav>
+
+  <div id="stage">
+    <section class="layer is-on" data-step="0">
+      <div class="envelope-wrap">
+        <img class="env" src="media/invite/envelope.webp" alt="">
+        <button class="seal" id="seal" type="button" aria-label="Open">
+          <img src="media/invite/seal-bronze.webp" alt="">
+          <span class="mono">R</span>
+        </button>
+        <div class="open-label">Para sa iyo.</div>
+        <button id="openBtn" type="button">Open · Pindutin</button>
+      </div>
+    </section>
+
+    <section class="layer" data-step="1">
+      <div class="card">
+        <p class="kicker">From me to you</p>
+        <h1>Reziel</h1>
+        <p class="line">Napakahalaga mo sa'kin.</p>
+      </div>
+    </section>
+
+    <section class="layer" data-step="2">
+      <div class="card">
+        <p class="kicker">For you</p>
+        <div class="scratch-box">
+          <div class="scratch-reveal"><em>Ikaw lang, ikaw talaga.</em></div>
+          <canvas id="scratch"></canvas>
+        </div>
+        <p class="hint">Scratch gently · Kuskusin nang dahan-dahan.</p>
+      </div>
+    </section>
+
+    <section class="layer" data-step="3">
+      <div class="oval"><img src="media/invite/reziel_oval.jpg" alt=""></div>
+      <p class="line" style="color:#f7f1e8; margin-top:22px;">Inaalagaan mo ako mula sa puso.</p>
+    </section>
+
+    <section class="layer" data-step="4">
+      <div class="mini-env">
+        <img src="media/invite/envelope-noseal.webp" alt="">
+      </div>
+      <p class="line" style="color:#f7f1e8; margin-top:18px;">I made you a film and a song.</p>
+      <p class="hint" style="color:#f6e4c0;">Gumawa ako ng pelikula at kanta para sa iyo.</p>
+    </section>
+
+    <section class="layer" data-step="5">
+      <div class="film-frame">
+        <div class="ph" id="filmPh">A film I made for you.</div>
+        <video id="film" src="media/film.mp4" poster="media/film_poster.jpg" playsinline preload="metadata"></video>
+      </div>
+    </section>
+
+    <section class="layer" data-step="6">
+      <div class="card">
+        <div class="close-seal">
+          <img src="media/invite/seal-bronze.webp" alt="">
+          <span class="mono">R</span>
+        </div>
+        <h2>I love you, Reziel.</h2>
+      </div>
+    </section>
+  </div>
+
+  <button id="next" type="button">Continue · Sige</button>
+  <script src="js/letter.js"></script>
+</body>
+</html>
